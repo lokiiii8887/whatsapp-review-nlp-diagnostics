@@ -1,0 +1,11 @@
+pandas
+matplotlib
+nltk
+numpy
+seaborn
+scikit-learn
+torch
+transformers
+sentencepiece
+protobuf
+google-play-scraper
