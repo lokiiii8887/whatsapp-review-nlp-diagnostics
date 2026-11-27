@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+
+reviews.csv
+sarcastic_reviews.csv
+accidental_1_star_reviews.csv
